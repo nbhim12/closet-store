@@ -1,0 +1,19 @@
+.header {
+  box-shadow: 0 -1px 0 0 #1A1A1F inset;
+  background: var(--surface);
+  position: sticky;
+  top: 0;
+  z-index: 120; 
+}
+
+.headerInner {
+  max-width: 1440px;
+  margin: 0 auto;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  min-height: var(--header-height);
+
+}
+
+.brand { display:flex; align-items:center; gap:12px; }
